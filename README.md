@@ -69,7 +69,7 @@ Built as a university final project at the Instituto Tecnológico de Costa Rica 
 | Isaac Villalobos | Supabase/PostgreSQL source: seeding, ETL to the DW, Apriori pipeline and rule storage, React app with recommendations; loader for `Equivalencias`; documentation |
 | Natalia Orozco | MongoDB source: Express + Mongoose API, seeding, ETL, React app; BCCR exchange-rate job |
 | Charlie Abarca | SQL Server and MySQL sources and their ETLs; DW schema; sales targets; Power BI reports and CSV export |
-| Dilan Hernandez | Neo4j source: graph model and Cypher seed, Express API, React app, ETL |
+| Dilan Hernandez | Neo4j source: graph model and Cypher seed, Express API, React app, ETL, Power BI reports |
 
 ---
 
